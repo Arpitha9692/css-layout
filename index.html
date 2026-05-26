@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Layout</title>
+    <style>
+        header{
+            position:sticky;
+            top:0;
+        }
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      main {
+        background-color: black;
+        height: 90vh;
+      }
+      nav {
+        background-color: pink;
+        height: 10vh;
+      }
+      .container {
+        background-color: green;
+        padding: 12px 25px;
+        /* display:flex;
+            justify-content: center; */
+        /* display:inline; */
+      }
+      .box1 {
+        background-color: palevioletred;
+        height: 80vh;
+        width: 45%;
+        margin: 12px 7px;
+        display: inline-block;
+        /* display:inline; */
+      }
+      .box2 {
+        background-color: blue;
+        display: inline-block;
+        height: 80vh;
+        width: 45%;
+        margin: 12px 0px;
+        /* display: inline; */
+      }
+      .text-center {
+        color: white;
+        text-align: center;
+        padding: 20px;
+        border: 2px solid grey;
+        border-radius: 40px;
+        margin: 20px 30px;
+      }
+      .orange-logo {
+        background-color: orange;
+        height: 10vh;
+      }
+      footer {
+        background-color: rgb(177, 107, 22);
+        height: 5vh;
+        width: 5vh;
+        border-radius: 20px;
+        position:fixed;
+        right:2px;
+        top: 390px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav></nav>
+    </header>
+    <main>
+      <div class="container">
+        <div class="box1"></div>
+        <div class="box2"></div>
+      </div>
+      <div class="text-center">
+        <p>This Is Full Stack Development</p>
+      </div>
+      <div class="orange-logo"></div>
+    </main>
+    <footer></footer>
+  </body>
+</html>
